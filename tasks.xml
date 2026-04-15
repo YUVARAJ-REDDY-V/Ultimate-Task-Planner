@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tasks>
+    <task>
+        <id>1</id>
+        <title>Review PHP Documentation</title>
+        <date>2026-04-15</date>
+        <status>pending</status>
+        <priority>High</priority>
+        <category>Study</category>
+        <important>yes</important>
+    </task>
+    <task>
+        <id>2</id>
+        <title>Complete Project Report</title>
+        <date>2026-04-14</date>
+        <status>completed</status>
+        <priority>High</priority>
+        <category>Work</category>
+        <important>no</important>
+    </task>
+    <task>
+        <id>3</id>
+        <title>Morning Workout Routine</title>
+        <date>2026-04-14</date>
+        <status>pending</status>
+        <priority>Medium</priority>
+        <category>Personal</category>
+        <important>no</important>
+    </task>
+    <task>
+        <id>4</id>
+        <title>Read XML Parsing Chapter</title>
+        <date>2026-04-13</date>
+        <status>pending</status>
+        <priority>Medium</priority>
+        <category>Study</category>
+        <important>no</important>
+    </task>
+    <task>
+        <id>5</id>
+        <title>Team Standup Meeting</title>
+        <date>2026-04-16</date>
+        <status>pending</status>
+        <priority>Low</priority>
+        <category>Work</category>
+        <important>yes</important>
+    </task>
+    <task>
+        <id>6</id>
+        <title>Grocery Shopping</title>
+        <date>2026-04-17</date>
+        <status>pending</status>
+        <priority>Low</priority>
+        <category>Personal</category>
+        <important>no</important>
+    </task>
+</tasks>
